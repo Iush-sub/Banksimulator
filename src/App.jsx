@@ -1,9 +1,9 @@
 import React from 'react'
-
+import Loginpage from './components/loginpage'
 const App = () => {
   return (
-    <div>
-      
+    <div className=''>
+      <Loginpage/>
     </div>
   )
 }
