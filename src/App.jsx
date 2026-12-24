@@ -1,5 +1,5 @@
 import React from 'react'
-import Loginpage from './components/loginpage'
+import Loginpage from './components/login/loginpage'
 const App = () => {
   return (
     <div className=''>
