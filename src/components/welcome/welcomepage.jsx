@@ -1,12 +1,15 @@
 import React from 'react'
 import Navigation from './navigation'
 import Welcometxt from './welcometxt'
+import Joinus from './joinus'
 
 const welcomepage = () => {
   return (
-    <div className='flex flex-col gap-1.5'>
+    <div className='bg-blue-300 h-screen relative'>
       <Navigation/>
       <Welcometxt/>
+      <Joinus/>
+      
     </div>
   )
 }
