@@ -3,7 +3,7 @@ import React from 'react'
 const navigation = () => {
   return (
     <div>
-      <div className='h-14 w-full bg-blue-500 px-5 py-4 flex justify-between'>
+      <div className='h-14 w-full bg-blue-500 px-5 py-4 flex justify-between border-b'>
         <div className='cursor-pointer font-bold text-xl'>
           Bank Simulator
         </div>
