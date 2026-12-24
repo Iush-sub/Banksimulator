@@ -1,13 +1,37 @@
-import { UserRound } from 'lucide-react'
+import { EyeOff, UserRound } from 'lucide-react'
 import React from 'react'
+import {Lock} from 'lucide-react'
+import {Eye} from 'lucide-react'
+
+
+
+
+
 
 const profileflex = () => {
+  const [Show ,Setshow]= React.useState(true)
+
+  const TogglePassword=()=>
+  {
+    
+    Setshow(!Show)
+  }
   return (
-    <div className='flex h-110 w-110 bg-transparent border flex-wrap justify-center  align-middle overflow-hidden  rounded-3xl py-30'>
-      <div className='flex w-full  items-center justify-center flex-col gap-4 mt-2'>
-      
-        <input placeholder='Email Id' type='text' className='w-70 align-middle flex justify-center gap-5 h-8 border rounded p-3' />
-        <input placeholder='Password' type='text' className='w-70 justify-center flex gap-5 h-8 rounded border p-3'/>
+    <div className='flex h-110 w-110 bg-transparent border flex-wrap justify-center  align-middle   rounded-3xl py-30 backdrop-blur-xs z-0'>
+      <div className='flex w-full  items-center justify-center flex-col gap-4 mt-2 '>
+        <div className='flex flex-row gap-2 -translate-x-2/40'><UserRound className='h-8'/>   
+          <input placeholder='Email Id' type='text' className='w-70 align-middle flex justify-center gap-5 h-8 border rounded p-3' />
+              
+        </div >
+        < div className='flex flex-row gap-2'> <Lock className='h-8'/>
+          <input placeholder='Password' type={Show?'password':Text} className='w-70 justify-center flex gap-5 h-8 rounded border p-3' />
+        
+          {
+            Show ? <EyeOff onClick={TogglePassword}/> : <Eye onClick={TogglePassword}/>
+          }
+        </div>
+        
+        
         <button className='bg-amber-100 w-50 p-1 text-bold border rounded-2xl mt-6 hover:bg-gray-300 '>Login</button></div>
     </div>
   )
