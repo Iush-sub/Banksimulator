@@ -4,8 +4,10 @@ import Welcomepage from './components/welcome/welcomepage'
 const App = () => {
   return (
     <div className=''>
-      {/* <Loginpage/> */}
+      {/* <Loginpage/> {login page}*/} 
+
       <Welcomepage/>
+      
     </div>
   )
 }
