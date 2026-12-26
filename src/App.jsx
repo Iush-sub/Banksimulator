@@ -1,13 +1,14 @@
 import React from 'react'
-import Loginpage from './components/login/loginpage'
-import Welcomepage from './components/welcome/welcomepage'
+// import Loginpage from './components/login/loginpage'
+// import Welcomepage from './components/welcome/welcomepage'
+import Dashboard from './components/dashboard/dashboard'
 const App = () => {
   return (
     <div className=''>
       {/* <Loginpage/> {login page}*/} 
+      {/* <Welcomepage/> */}
 
-      <Welcomepage/>
-      
+      <Dashboard/>
     </div>
   )
 }
