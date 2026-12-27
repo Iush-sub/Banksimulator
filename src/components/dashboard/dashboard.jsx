@@ -2,6 +2,7 @@ import React from 'react'
 import Menubar from './menubar'
 import Welcomeflex from './welcomeflex'
 import Expenseflex from './expenseflex'
+import Balanceflex from './balanceflex'
 
 const dashboard = () => {
   return (
@@ -11,10 +12,14 @@ const dashboard = () => {
       
         <div className='flex-1 w-min-0 '>
         <Welcomeflex />
-        <div className='flex flex-row'>
-        <div className='flex  w-100 h-80 bg-amber-400 mt-5'>
+        <div className='flex flex-row gap-5'>
+          <div className='flex  w-100 h-80 bg-amber-400 mt-5'>
           <Expenseflex/>
-        </div>
+          </div>
+          <div className='flex-1 bg-amber-600 mt-5 '>
+            <Balanceflex/>
+          </div>
+
         </div>
       </div>
       

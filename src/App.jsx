@@ -4,7 +4,7 @@ import React from 'react'
 import Dashboard from './components/dashboard/dashboard'
 const App = () => {
   return (
-    <div className=''>
+    <div className='pr-3'>
       {/* <Loginpage/> {login page}*/} 
       {/* <Welcomepage/> */}
 
