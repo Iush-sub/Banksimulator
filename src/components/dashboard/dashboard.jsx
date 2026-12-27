@@ -4,7 +4,7 @@ import Welcomeflex from './welcomeflex'
 const dashboard = () => {
   return (
     <div>
-      <div className='flex gap-5'>
+      <div className='flex gap-2'>
       <Menubar/>
       <Welcomeflex/>
       </div>
