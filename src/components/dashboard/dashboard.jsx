@@ -11,11 +11,11 @@ const dashboard = () => {
       
         <div className='flex-1 w-min-0 '>
         <Welcomeflex />
-        <div className='flex  w-80 h-60 bg-amber-400 mt-5'>
+        <div className='flex flex-row'>
+        <div className='flex  w-100 h-80 bg-amber-400 mt-5'>
           <Expenseflex/>
-
         </div>
-        
+        </div>
       </div>
       
       
