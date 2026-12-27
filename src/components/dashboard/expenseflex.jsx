@@ -5,7 +5,7 @@ const expenseflex = () => {
   return (
     <div className='flex py-4 px-2 justify-between flex-col items-center align-middle w-full mb-6'>
       <div className='flex flex-row justify-between w-full '>
-        <div className='flex flex-col'>
+        <div className='flex flex-col text-2xl font-bold'>
           Expense Tally
         </div>
         <div className='flex flex-col'>

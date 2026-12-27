@@ -20,7 +20,7 @@ const menubar = () => {
 
   
   return (
-    <div className=' w-60 bg-red-400 h-screen py-4 px-3 flex-col gap-2 flex'>
+    <div className=' w-60 bg-red-400 h-screen py-4 px-3 flex-col gap-2 flex '>
       
       <div className='text-2xl font-bold flex flex-row gap-3'>
         <HandCoins className='translate-y-1'/>Bank simulator
