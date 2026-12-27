@@ -1,9 +1,16 @@
 import React from 'react'
 import Menubar from './menubar'
+import Welcomeflex from './welcomeflex'
 const dashboard = () => {
   return (
     <div>
+      <div className='flex gap-5'>
       <Menubar/>
+      <Welcomeflex/>
+      </div>
+      
+      
+      
     </div>
   )
 }

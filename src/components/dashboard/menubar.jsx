@@ -6,11 +6,15 @@ const menubar = () => {
 
    var menu=[{
     id:1,
-    name:'dashboard'
+    name:'Dashboard'
   },
   {
     id:2,
     name:'not-dashboard'
+  },
+  {
+    id:3,
+    name:'another dashboard'
   }
   ]
 
